@@ -151,4 +151,4 @@ The app runs on almost anything, but the experience varies a lot.
 
 ---
 
-*video-upscaler-workspace · Updated 2027-01-01 · Shared under the MIT License*
+*video-upscaler-workspace · Updated 2027-01-02 · Shared under the MIT License*
